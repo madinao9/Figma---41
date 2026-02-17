@@ -1,0 +1,36 @@
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding:56px 100px;
+    a{
+        font-family: Open;
+font-weight: 600;
+font-size: 16px;
+line-height: 28px;
+letter-spacing: 0%;
+vertical-align: middle;
+text-decoration: none;
+color: #0A2640;
+
+    }
+    .links{
+        display: flex;
+        gap: 40px;
+        align-items: center;
+    }
+    button{
+        padding: 8px 40px;
+        border-radius: 24px;
+        border: 2px solid #0A2640;
+        background: none;
+
+font-weight: 700;
+font-style: Bold;
+font-size: 16px;
+line-height: 24px;
+letter-spacing: 0%;
+vertical-align: middle;
+
+    }
+}

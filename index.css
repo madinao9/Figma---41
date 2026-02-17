@@ -1,0 +1,188 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 56px 100px;
+}
+nav a {
+  font-family: Open;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 28px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  text-decoration: none;
+  color: #0A2640;
+}
+nav .links {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+nav button {
+  padding: 8px 40px;
+  border-radius: 24px;
+  border: 2px solid #0A2640;
+  background: none;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+
+header .h1 {
+  text-align: center;
+}
+header h3 {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 32px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+header h1 {
+  font-weight: 400;
+  font-size: 64px;
+  line-height: 84px;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+}
+header .header {
+  display: flex;
+  align-items: center;
+  padding: 40px 100px;
+  gap: 100px;
+}
+header h4 {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 28px;
+  letter-spacing: 0%;
+}
+header h2 {
+  font-weight: 400;
+  font-size: 48px;
+  line-height: 72px;
+  letter-spacing: 0%;
+}
+header .svg {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+section {
+  padding: 96px 200px;
+  text-align: center;
+}
+section .boxes {
+  padding: 40px 1px;
+  display: flex;
+  gap: 50px;
+}
+section h5 {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 28px;
+  letter-spacing: 0%;
+}
+section h3 {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 32px;
+  letter-spacing: 0%;
+}
+section h4 {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 28px;
+  letter-spacing: 0%;
+}
+section .svg {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+section .cards {
+  padding: 124px 100px;
+  padding: 72px 242px;
+  background: #0A2640;
+  border-radius: 12px;
+}
+section input {
+  padding: 12px 32px;
+  padding-right: 150px;
+  border-radius: 240px;
+  border: 2px solid #FFFFFF;
+}
+section button {
+  padding: 14px 56px;
+  border-radius: 240px;
+  background: #65E4A3;
+  border: 2px solid #65E4A3;
+}
+section h1 {
+  color: white;
+  font-weight: 400;
+  font-size: 48px;
+  line-height: 72px;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+}
+
+footer {
+  display: flex;
+  padding: 100px 100px;
+  justify-content: space-between;
+}
+footer .footer {
+  display: flex;
+  gap: 96px;
+}
+footer h2 {
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 20px;
+  line-height: 32px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+footer a {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 32px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  text-decoration: none;
+  color: #777777;
+}
+footer p {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 28px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  color: #777777;
+}
+footer h3 {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 28px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  color: #777777;
+}/*# sourceMappingURL=index.css.map */

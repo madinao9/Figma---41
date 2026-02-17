@@ -1,0 +1,62 @@
+section{
+    padding: 96px 200px;
+    .boxes{
+        padding: 40px 1px;
+        display: flex;
+        gap: 50px;
+    }
+    h5{
+font-weight: 400;
+font-size: 16px;
+line-height: 28px;
+letter-spacing: 0%;
+
+    }
+    h3{
+font-weight: 400;
+font-size: 20px;
+line-height: 32px;
+letter-spacing: 0%;
+
+    }
+    h4{
+font-weight: 400;
+font-size: 16px;
+line-height: 28px;
+letter-spacing: 0%;
+
+    }
+    .svg{
+        display: flex;
+        align-items: center;
+        gap: 12px;
+    }text-align: center;
+    .cards{
+padding: 124px 100px;
+padding: 72px 242px ;
+background: #0A2640;
+border-radius: 12px;
+    }
+    input{
+        padding: 12px 32px;
+        padding-right: 150px;
+        border-radius: 240px;
+        border: 2px solid #FFFFFF
+    }
+    button{
+        padding: 14px 56px;
+        border-radius: 240px;
+        background: #65E4A3;
+border: 2px solid #65E4A3
+    }
+    h1{
+        color: white;
+font-weight: 400;
+font-size: 48px;
+line-height: 72px;
+letter-spacing: 0%;
+text-align: center;
+vertical-align: middle;
+
+    }
+}
